@@ -1,0 +1,7 @@
+academia.db
+academia.db-wal
+academia.db-shm
+backups/
+.streamlit/secrets.toml
+.env
+__pycache__/
