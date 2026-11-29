@@ -1,7 +1,20 @@
+# Banco de dados e backups (contêm dados de alunos)
 academia.db
 academia.db-wal
 academia.db-shm
+*.db
+*.sqlite
+*.sqlite3
 backups/
+
+# Python
+__pycache__/
+*.pyc
+
+# Ambientes virtuais
+venv/
+.venv/
+
+# Configurações locais e segredos
 .streamlit/secrets.toml
 .env
-__pycache__/
